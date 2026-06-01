@@ -1,0 +1,11 @@
+# Claude Code
+.claude/
+.claudian/
+
+# Obsidian workspace
+.obsidian/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
