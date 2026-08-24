@@ -1,0 +1,385 @@
+{
+  "readTimes": {
+    "1778428800": 25,
+    "1778947200": 1893,
+    "1779120000": 8272,
+    "1779552000": 3248,
+    "1779638400": 1407,
+    "1779811200": 6630,
+    "1780156800": 120
+  },
+  "readDays": 6,
+  "readLongest": [
+    {
+      "book": {
+        "bookId": "CB_08sFGAFHqFec73y75L5u57ft",
+        "title": "全球通史：从史前到21世纪（第7版新校本 上下两册）_【美】斯塔夫里阿诺斯",
+        "author": "【美】斯塔夫里阿诺斯",
+        "cover": "https://res.weread.qq.com/wrepub/CB_DZcGpwGov9oe71E71a8Aj5M1_parsecover",
+        "version": 30622381,
+        "format": "epub",
+        "type": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payType": 134217761,
+        "finished": 1,
+        "free": 1,
+        "mcardDiscount": 0,
+        "ispub": 0,
+        "cpid": 0,
+        "publishTime": "",
+        "lastChapterIdx": 61,
+        "paperBook": {
+          "skuId": ""
+        },
+        "centPrice": 0,
+        "copyrightChapterUids": [],
+        "hasKeyPoint": true,
+        "limitShareChat": 0,
+        "inStoreBookId": "3004232410",
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "selfProduceIncentive": false,
+        "webBookControl": 0,
+        "isAutoDownload": 1
+      },
+      "readTime": 11361,
+      "tags": [
+        "笔记最多"
+      ]
+    },
+    {
+      "book": {
+        "bookId": "3300205076",
+        "title": "财经（2026年第10期）",
+        "author": "财经",
+        "intro": "中国资产尤其是科技资产的价值跃升具有重塑全球竞争格局的战略意义，\n这不仅是经济现象，更是大国博弈中科技主权与金融主权同步确立的关键标志",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_fg1pxipvqc5rjly3agirgm/s_cpplatform_fg1pxipvqc5rjly3agirgm1778580735.jpg",
+        "version": 439171188,
+        "format": "epub",
+        "type": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payType": 1048577,
+        "finished": 1,
+        "maxFreeChapter": 6,
+        "maxFreeInfo": {
+          "maxfreeChapterIdx": 6,
+          "maxfreeChapterUid": 6,
+          "maxfreeChapterRatio": 25
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 4559092,
+        "publishTime": "2026-05-11 00:00:00",
+        "lastChapterIdx": 55,
+        "paperBook": {
+          "skuId": ""
+        },
+        "centPrice": 2000,
+        "copyrightChapterUids": [
+          2
+        ],
+        "inStoreBookId": "",
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "selfProduceIncentive": false,
+        "webBookControl": 0,
+        "isAutoDownload": 1
+      },
+      "readTime": 10178,
+      "tags": [
+        "单日阅读最久"
+      ]
+    }
+  ],
+  "preferCategory": [
+    {
+      "categoryId": 1700000,
+      "categoryTitle": "期刊杂志",
+      "parentCategoryId": 1700000,
+      "parentCategoryTitle": "期刊杂志",
+      "readingCount": 2,
+      "readingTime": 10165
+    },
+    {
+      "categoryId": 1000000,
+      "categoryTitle": "个人成长",
+      "parentCategoryId": 1000000,
+      "parentCategoryTitle": "个人成长",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 200000,
+      "categoryTitle": "历史",
+      "parentCategoryId": 200000,
+      "parentCategoryTitle": "历史",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 300000,
+      "categoryTitle": "文学",
+      "parentCategoryId": 300000,
+      "parentCategoryTitle": "文学",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 1100000,
+      "categoryTitle": "经济理财",
+      "parentCategoryId": 1100000,
+      "parentCategoryTitle": "经济理财",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 900000,
+      "categoryTitle": "社会文化",
+      "parentCategoryId": 900000,
+      "parentCategoryTitle": "社会文化",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 600000,
+      "categoryTitle": "哲学宗教",
+      "parentCategoryId": 600000,
+      "parentCategoryTitle": "哲学宗教",
+      "readingCount": 0,
+      "readingTime": 0
+    },
+    {
+      "categoryId": 800000,
+      "categoryTitle": "心理",
+      "parentCategoryId": 800000,
+      "parentCategoryTitle": "心理",
+      "readingCount": 0,
+      "readingTime": 0
+    }
+  ],
+  "preferCategoryWord": "偏好阅读期刊杂志",
+  "readStat": [
+    {
+      "stat": "读过",
+      "counts": "3本"
+    },
+    {
+      "stat": "读完",
+      "counts": "0本"
+    },
+    {
+      "stat": "阅读",
+      "counts": "6天"
+    },
+    {
+      "stat": "笔记",
+      "counts": "132条"
+    }
+  ],
+  "registTime": 1530874027,
+  "dayAverageReadTime": 696,
+  "baseTime": 1777564800,
+  "totalReadTime": 21595,
+  "readDistributionWord": "点评分布",
+  "preferBooks": [
+    {
+      "type": 13,
+      "title": "我的最爱"
+    },
+    {
+      "type": 1,
+      "title": "近期偏爱"
+    },
+    {
+      "type": 0,
+      "title": "常读常新"
+    },
+    {
+      "type": 5,
+      "title": "思考最多",
+      "bookInfo": {
+        "bookId": "CB_08sFGAFHqFec73y75L5u57ft",
+        "title": "全球通史：从史前到21世纪（第7版新校本 上下两册）_【美】斯塔夫里阿诺斯",
+        "author": "【美】斯塔夫里阿诺斯",
+        "cover": "https://res.weread.qq.com/wrepub/CB_DZcGpwGov9oe71E71a8Aj5M1_parsecover",
+        "version": 30622381,
+        "format": "epub",
+        "type": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payType": 134217761,
+        "finished": 1,
+        "free": 1,
+        "mcardDiscount": 0,
+        "ispub": 0,
+        "cpid": 0,
+        "publishTime": "",
+        "lastChapterIdx": 61,
+        "paperBook": {
+          "skuId": ""
+        },
+        "centPrice": 0,
+        "copyrightChapterUids": [],
+        "hasKeyPoint": true,
+        "limitShareChat": 0,
+        "inStoreBookId": "3004232410",
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "selfProduceIncentive": false,
+        "webBookControl": 0,
+        "isAutoDownload": 1
+      },
+      "reason": "笔记最多"
+    },
+    {
+      "type": 3,
+      "title": "最沉浸的"
+    },
+    {
+      "type": 4,
+      "title": "读到深夜"
+    },
+    {
+      "type": 7,
+      "title": "第一本阅读",
+      "bookInfo": {
+        "bookId": "3300205076",
+        "title": "财经（2026年第10期）",
+        "author": "财经",
+        "intro": "中国资产尤其是科技资产的价值跃升具有重塑全球竞争格局的战略意义，\n这不仅是经济现象，更是大国博弈中科技主权与金融主权同步确立的关键标志",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_fg1pxipvqc5rjly3agirgm/s_cpplatform_fg1pxipvqc5rjly3agirgm1778580735.jpg",
+        "version": 439171188,
+        "format": "epub",
+        "type": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payType": 1048577,
+        "finished": 1,
+        "maxFreeChapter": 6,
+        "maxFreeInfo": {
+          "maxfreeChapterIdx": 6,
+          "maxfreeChapterUid": 6,
+          "maxfreeChapterRatio": 25
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 4559092,
+        "publishTime": "2026-05-11 00:00:00",
+        "lastChapterIdx": 55,
+        "paperBook": {
+          "skuId": ""
+        },
+        "centPrice": 2000,
+        "copyrightChapterUids": [
+          2
+        ],
+        "inStoreBookId": "",
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "selfProduceIncentive": false,
+        "webBookControl": 0,
+        "isAutoDownload": 1
+      },
+      "reason": "2026/05/17/阅读"
+    },
+    {
+      "type": 6,
+      "title": "最爱期刊杂志",
+      "bookInfo": {
+        "bookId": "3300205076",
+        "title": "财经（2026年第10期）",
+        "author": "财经",
+        "intro": "中国资产尤其是科技资产的价值跃升具有重塑全球竞争格局的战略意义，\n这不仅是经济现象，更是大国博弈中科技主权与金融主权同步确立的关键标志",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_fg1pxipvqc5rjly3agirgm/s_cpplatform_fg1pxipvqc5rjly3agirgm1778580735.jpg",
+        "version": 439171188,
+        "format": "epub",
+        "type": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payType": 1048577,
+        "finished": 1,
+        "maxFreeChapter": 6,
+        "maxFreeInfo": {
+          "maxfreeChapterIdx": 6,
+          "maxfreeChapterUid": 6,
+          "maxfreeChapterRatio": 25
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 4559092,
+        "publishTime": "2026-05-11 00:00:00",
+        "lastChapterIdx": 55,
+        "paperBook": {
+          "skuId": ""
+        },
+        "centPrice": 2000,
+        "copyrightChapterUids": [
+          2
+        ],
+        "inStoreBookId": "",
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "selfProduceIncentive": false,
+        "webBookControl": 0,
+        "isAutoDownload": 1
+      },
+      "reason": "阅读了2小时"
+    },
+    {
+      "type": 2,
+      "title": "最爱分享"
+    },
+    {
+      "type": 12,
+      "title": "共读最多"
+    },
+    {
+      "type": 10,
+      "title": "欣赏小众"
+    },
+    {
+      "type": 8,
+      "title": "总有一天读完"
+    }
+  ],
+  "readRecordsWord": "书籍分布",
+  "preferTime": null,
+  "preferTimeWord": null,
+  "compare": null,
+  "preferAuthor": null,
+  "preferPublisher": null,
+  "preferCp": null
+}

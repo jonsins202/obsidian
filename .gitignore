@@ -9,3 +9,11 @@
 Thumbs.db
 .DS_Store
 desktop.ini
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env
+# ZCode agent 会话内部文件
+.zcode/
